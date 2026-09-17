@@ -1,5 +1,12 @@
 # Update History
 
+### Version 8.3.1
+<hr/>
+Release Date: 2026/09/17
+
+* SPS Module:
+    * Minor UI fix
+
 ### Version 8.3.0
 <hr/>
 Release Date: 2026/08/24
