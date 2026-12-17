@@ -66,6 +66,7 @@ RakutenReward.INSTANCE.getAppCode();
 | [removeRakutenRewardListener](#rakutenrewardlistener) | RakutenRewardListenerを取り除く |
 | [requestForConsent](#利用規約への同意をリクエスト)                  | 利用規約への同意をリクエスト             |
 | [setRa](#クッキーをセットする)                                  | Ra クッキーをセットする              |
+| setRaeToken                                           | ⚠️ 非推奨 - RAE トークンをセットする ([RewardTokenProvider](../migration/v8-migration.md)を使用してください)             |
 | setRidToken                                           | ⚠️ 非推奨 - RID トークンをセットする ([RewardTokenProvider](../migration/v8-migration.md)を使用してください)             |
 | [setRp](#クッキーをセットする)                                  | Rp クッキーをセットする              |
 | [setRz](#クッキーをセットする)                                  | Rz クッキーをセットする              |
@@ -122,22 +123,7 @@ RakutenReward.getMissions({ missions ->
 [![support version](http://img.shields.io/badge/core-3.3.3+-green.svg?style=flat)](https://github.com/rakuten-ads/Rakuten-Reward-Native-Android/releases/tag/rel_20220826_v3_3_0)  
 ```kotlin
 val result : RewardApiResult<List<MissionData>> = RakutenRewardCoroutine.getMissions()
-```
-
-<details>
-<summary>エラーコード一覧</summary>
-
-| RakutenRewardAPIError | 理由 |
-|---|---|
-| `SDKNOTACTIVE` | SDK はオプトアウトされている |
-| `USER_NOT_CONSENT` | ユーザーがまだ利用規約に同意していない |
-| `APPCODEINVLID` | アプリケーションキーが無効 |
-| `TOKENEXPIRE` | アクセストークンが期限切れ、または取得できなかった |
-| `INVALIDREQUEST` | リクエストが無効 |
-| `NETWORKERROR` | ネットワークまたはその他のHTTPエラー |
-| `UNKNOWN` | 予期しないまたは解析できないサーバーレスポンス |
-
-</details>
+```  
 
 <br>
 
@@ -159,22 +145,7 @@ RakutenReward.getMissionsLite({ missions ->
 [![support version](http://img.shields.io/badge/core-6.1.0+-green.svg?style=flat)](https://github.com/rakuten-ads/Rakuten-Reward-Native-Android/releases/tag/rel_20240926_v6.1.0)  
 ```kotlin
 val result : RewardApiResult<List<MissionLiteData>> = RakutenRewardCoroutine.getMissionsLite()
-```
-
-<details>
-<summary>エラーコード一覧</summary>
-
-| RakutenRewardAPIError | 理由 |
-|---|---|
-| `SDKNOTACTIVE` | SDK はオプトアウトされている |
-| `USER_NOT_CONSENT` | ユーザーがまだ利用規約に同意していない |
-| `APPCODEINVLID` | アプリケーションキーが無効 |
-| `TOKENEXPIRE` | アクセストークンが期限切れ、または取得できなかった |
-| `INVALIDREQUEST` | リクエストが無効 |
-| `NETWORKERROR` | ネットワークまたはその他のHTTPエラー |
-| `UNKNOWN` | 予期しないまたは解析できないサーバーレスポンス |
-
-</details>
+```  
 
 <br>
 
@@ -195,22 +166,7 @@ RakutenReward.getMissionDetails("<actionCode>", { mission ->
 [![support version](http://img.shields.io/badge/core-6.1.0+-green.svg?style=flat)](https://github.com/rakuten-ads/Rakuten-Reward-Native-Android/releases/tag/rel_20240926_v6.1.0)  
 ```kotlin
 val result : RewardApiResult<MissionData> = RakutenRewardCoroutine.getMissionDetails()
-```
-
-<details>
-<summary>エラーコード一覧</summary>
-
-| RakutenRewardAPIError | 理由 |
-|---|---|
-| `SDKNOTACTIVE` | SDK はオプトアウトされている |
-| `USER_NOT_CONSENT` | ユーザーがまだ利用規約に同意していない |
-| `APPCODEINVLID` | アプリケーションキーが無効 |
-| `TOKENEXPIRE` | アクセストークンが期限切れ、または取得できなかった |
-| `INVALIDREQUEST` | `actionCode` が無効 |
-| `NETWORKERROR` | ネットワークまたはその他のHTTPエラー |
-| `UNKNOWN` | 予期しないまたは解析できないサーバーレスポンス、またはミッションデータが解析できなかった |
-
-</details>
+```  
 
 <br>
 
@@ -230,24 +186,9 @@ RakutenReward.getPointHistory({ pointHistory ->
 [![support version](http://img.shields.io/badge/core-3.3.3+-green.svg?style=flat)](https://github.com/rakuten-ads/Rakuten-Reward-Native-Android/releases/tag/rel_20220826_v3_3_0)  
 ```kotlin
 val result : RewardApiResult<RakutenRewardPointHistory> = RakutenRewardCoroutine.getPointHistory()
-```
+```   
 
-<details>
-<summary>エラーコード一覧</summary>
-
-| RakutenRewardAPIError | 理由 |
-|---|---|
-| `SDKNOTACTIVE` | SDK はオプトアウトされている |
-| `USER_NOT_CONSENT` | ユーザーがまだ利用規約に同意していない |
-| `APPCODEINVLID` | アプリケーションキーが無効 |
-| `TOKENEXPIRE` | アクセストークンが期限切れ、または取得できなかった |
-| `INVALIDREQUEST` | リクエストが無効 |
-| `NETWORKERROR` | ネットワークまたはその他のHTTPエラー |
-| `UNKNOWN` | 予期しないまたは解析できないサーバーレスポンス |
-
-</details>
-
-<br>
+<br>  
 
 ### 未獲得ミッションリスト  
 こちらの API は [`MissionAchievementData`](../apiData/README.md#missionachievementdata) オブジェクトのリストを戻る。  
@@ -265,24 +206,9 @@ RakutenReward.getUnclaimedItems({ unclaimed ->
 [![support version](http://img.shields.io/badge/core-3.3.3+-green.svg?style=flat)](https://github.com/rakuten-ads/Rakuten-Reward-Native-Android/releases/tag/rel_20220826_v3_3_0)  
 ```kotlin
 val result : RewardApiResult<List<MissionAchievementData>> = RakutenRewardCoroutine.getUnclaimedItems()
-```
+```   
 
-<details>
-<summary>エラーコード一覧</summary>
-
-| RakutenRewardAPIError | 理由 |
-|---|---|
-| `SDKNOTACTIVE` | SDK はオプトアウトされている |
-| `USER_NOT_CONSENT` | ユーザーがまだ利用規約に同意していない |
-| `APPCODEINVLID` | アプリケーションキーが無効 |
-| `TOKENEXPIRE` | アクセストークンが期限切れ、または取得できなかった |
-| `INVALIDREQUEST` | リクエストが無効 |
-| `NETWORKERROR` | ネットワークまたはその他のHTTPエラー |
-| `UNKNOWN` | 予期しないまたは解析できないサーバーレスポンス |
-
-</details>
-
-<br>
+<br>  
 
 ### Init API  
 リワードSDKの初期化  
@@ -297,7 +223,7 @@ RakutenReward.init("<appCode>")
 |---------|-----------------------------------------|
 | AppCode | アプリケーションキー (こちらは楽天リワードの開発者ポータルから取得できます) |
 
-**RIDログインオプションの場合**
+**RID, RAEログインオプションの場合**
 v8以降では、初期化時に`RewardTokenProvider`を提供することを推奨します：
 ```kotlin
 val tokenProvider = object: RewardTokenProvider {
@@ -334,25 +260,9 @@ RakutenReward.logAction("actionCode", {
 [![support version](http://img.shields.io/badge/core-3.3.3+-green.svg?style=flat)](https://github.com/rakuten-ads/Rakuten-Reward-Native-Android/releases/tag/rel_20220826_v3_3_0)  
 ```kotlin
 val result : RewardApiResult<Unit> = RakutenRewardCoroutine.logAction("actionCode")
-```
+```   
 
-<details>
-<summary>エラーコード一覧</summary>
-
-| RakutenRewardAPIError | 理由 |
-|---|---|
-| `SDKNOTACTIVE` | SDK はオプトアウトされている |
-| `USER_NOT_CONSENT` | ユーザーがまだ利用規約に同意していない |
-| `APPCODEINVLID` | アプリケーションキーが無効 |
-| `TOKENEXPIRE` | アクセストークンが期限切れ、または取得できなかった |
-| `INVALIDREQUEST` | `actionCode` が空、または無効 |
-| `MISSION_REACHED_CAP` | ミッションはすでに上限に達しています。アクションは送信されません |
-| `NETWORKERROR` | ネットワークまたはその他のHTTPエラー |
-| `UNKNOWN` | 予期しないまたは解析できないサーバーレスポンス |
-
-</details>
-
-<br>
+<br>  
 
 #### ミッション達成が上限に達した  
 
@@ -376,20 +286,9 @@ RakutenReward.memberInfo({ user ->
 [![support version](http://img.shields.io/badge/core-3.3.3+-green.svg?style=flat)](https://github.com/rakuten-ads/Rakuten-Reward-Native-Android/releases/tag/rel_20220826_v3_3_0)  
 ```kotlin
 val result : RewardApiResult<RakutenRewardUser> = RakutenRewardCoroutine.memberInfo()
-```
+```   
 
-<details>
-<summary>エラーコード一覧</summary>
-
-| RakutenRewardAPIError | 理由 |
-|---|---|
-| `APPCODEINVLID` | アプリケーションキーが無効 |
-| `USER_NOT_CONSENT` | ユーザーがまだ利用規約に同意していない |
-| `TOKENEXPIRE` | アクセストークンが期限切れ、または取得できなかった |
-
-</details>
-
-<br>
+<br>  
 
 ### 楽天リワードのページを開く  
 SDK は各種SDKのページを開くためのAPIを提供しております  

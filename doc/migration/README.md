@@ -38,7 +38,7 @@ maven {
 RakutenReward.init(context, "<AppCode>")
 ```
 
-#### For RID, RAE login options
+#### For RAE, RID login options
 * Remove the following `init` method if you are using it
 ```kotlin
 RakutenReward.init("<AppCode>", "<Token>")

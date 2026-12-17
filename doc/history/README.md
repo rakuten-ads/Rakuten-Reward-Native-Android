@@ -1,51 +1,12 @@
 # Update History
 
-### Version 8.3.1
-<hr/>
-Release Date: 2026/09/17
-
-* SPS Module:
-    * Minor UI fix
-
-### Version 8.3.0
-<hr/>
-Release Date: 2026/08/24
-
-* SPS Module:
-    * Entrance flow changed  
-    * Support Google Interstitial Ads (Refer [here](../sps/README.md#google-interstitial-ad))
-    * Support Campaign Deeplink via `openSpsPortal` (Refer [here](../sps/README.md#campagin-deeplink))
-* Minor UI bug fix
-* Removed deprecated RAE API `RakutenReward.setRaeToken`
-* Removed deprecated environment enum entries 
-
-### Version 8.2.1
-<hr/>
-Release Date: 2026/07/30
-
-* Show progress count in mission list screen
-* JavaScript Extension module:
-    * Added new JS interface APIs with unified callback result shape
-    * Added `getMissionLite`, `getMissionDetails`, `getUnclaimList`, and `claimMissionPoint` APIs
-    * `USER_NOT_CONSENT` status will automatically show TOS popup to request user consent
-
-### Version 8.2.0
-<hr/>
-Release Date: 2026/05/22
-
-* SPS module:
-   * Support simple-web Ad in entrance screen and claim screen
-   * Return USER_NOT_CONSENT error when user cancels SPS registration
-* Update edge-to-edge UI on Android 15+
-* Deprecated unused environment enum entries 
-
 ### Version 8.1.0
 <hr/>
 Release Date: 2026/03/12
 
-* Minor UI fix
-* SPS module:    
-  * Minor error UI fix
+* 軽微なUI修正
+* SPS module:  
+  * 軽微なエラーUI修正
 
 ### Version 8.0.0
 <hr/>
