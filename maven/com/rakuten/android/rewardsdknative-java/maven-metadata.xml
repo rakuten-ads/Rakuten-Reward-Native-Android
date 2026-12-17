@@ -3,8 +3,8 @@
   <groupId>com.rakuten.android</groupId>
   <artifactId>rewardsdknative-java</artifactId>
   <versioning>
-    <latest>8.1.1</latest>
-    <release>8.1.1</release>
+    <latest>8.2.2</latest>
+    <release>8.2.2</release>
     <versions>
       <version>8.0.0</version>
       <version>8.1.0</version>
@@ -13,7 +13,8 @@
       <version>8.3.0</version>
       <version>8.3.1</version>
       <version>8.1.1</version>
+      <version>8.2.2</version>
     </versions>
-    <lastUpdated>20261217025402</lastUpdated>
+    <lastUpdated>20261217030117</lastUpdated>
   </versioning>
 </metadata>

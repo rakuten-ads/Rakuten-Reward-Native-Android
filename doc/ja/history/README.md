@@ -1,12 +1,32 @@
 # 更新履歴
 
+### バージョン 8.2.1
+<hr/>
+リリース日: 2026/07/30
+
+* ミッション一覧画面に進捗数を表示
+* JavaScript拡張モジュール：
+  * 統一されたコールバック結果形式を持つ新しいJSインターフェースAPIを追加
+  * `getMissionLite`、`getMissionDetails`、`getUnclaimList`、`claimMissionPoint` APIを追加
+  * `USER_NOT_CONSENT`ステータスの場合、ユーザーの同意を求めるTOSポップアップを自動的に表示
+
+### バージョン 8.2.0
+<hr/>
+リリース日: 2026/05/22
+
+* SPSモジュール：
+  * エントランス画面および受け取り画面で simple-web 広告をサポート
+  * ユーザーがSPS登録をキャンセルした場合、USER_NOT_CONSENT エラーを返す
+* Android 15 以降でエッジツーエッジUIを更新
+* 未使用の環境 enum エントリを非推奨化
+
 ### バージョン 8.1.0
 <hr/>
 リリース日: 2026/03/12
 
-* Minor UI fix
-* SPSモジュール :   
-  * Minor error UI fix
+* 軽微なUI修正
+* SPSモジュール : 
+  * 軽微なエラーUI修正
 
 ### バージョン 8.0.0
 <hr/>
